@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nw-navy: #102A43;
+    --nw-teal: #087F8C;
+    --nw-lime: #B7D96B;
+    --nw-amber: #E7A23B;
+  }
+
+  html.dark body {
+    background-color: #091522;
+    color: #e2e8f0;
+  }
+
+  html.light body {
+    background-color: #f1f5f9;
+    color: #0f172a;
+  }
+}
+
+/* Custom NOC scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(8, 127, 140, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(8, 127, 140, 0.75);
+}
